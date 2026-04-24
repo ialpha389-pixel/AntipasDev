@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>Antipas - Portfolio</title>
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CDN (pour les icônes) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    /* Styles inline pour les détails personnalisés */
+    body { background-color: #0d1117; color: #c9d1d9; }
+    .navbar-dark .navbar-nav .nav-link { color: #c9d1d9; }
+    .navbar-dark .navbar-nav .nav-link:hover { color: #58a6ff; }
+    .hero-section {
+      background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+      padding: 5rem 0 3rem;
+    }
+    .card { background-color: #161b22; border: 1px solid #30363d; color: #c9d1d9; }
+    .btn-outline-light:hover { background-color: #58a6ff; border-color: #58a6ff; }
+    .badge { font-size: 0.8rem; }
+    footer { background-color: #161b22; border-top: 1px solid #30363d; }
+  </style>
+</head>
+<body>
+  <!-- Navigation fixe -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Antipas</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section Héro (votre photo en haut) -->
+  <header class="hero-section text-center text-white">
+    <div class="container">
+      <!-- REMPLACEZ l'attribut src ci-dessous par votre photo de profil -->
+      <img src="veste bleu.jpg" alt="Photo Antipas" class="rounded-circle border border-3 border-primary mb-4" width="180" height="180" style="object-fit: cover;">
+      <h1 class="display-4 fw-bold">MWEMA ILDEPHONSE ALPHA</h1>
+      <p class="lead mb-3">Développeur Web & Desktop • Community Manager • Redacteur sur impeccable-Actu.net </p>
+      <p class="fs-5 mb-4">"Votre vision, mon code – Applications web, desktop & stratégie digitale"</p>
+      <a href="contact.html" class="btn btn-primary btn-lg me-3">Obtenir un devis gratuit</a>
+      <a href="portfolio.html" class="btn btn-outline-light btn-lg">Voir mon travail</a>
+    </div>
+  </header>
+
+  <!-- Services rapides -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Ce que je fais</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4">
+            <i class="bi bi-code-slash display-4 text-primary mb-3"></i>
+            <h5>Développement Web</h5>
+            <p>Sites modernes, responsives et optimisés pour votre activité.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4">
+            <i class="bi bi-window display-4 text-primary mb-3"></i>
+            <h5>Applications Desktop</h5>
+            <p>Logiciels de gestion (ONG, magasins, supermarchés) sur mesure.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4">
+            <i class="bi bi-megaphone display-4 text-primary mb-3"></i>
+            <h5>Community Management</h5>
+            <p>Stratégie social media, création de contenu et animation de communautés.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Derniers projets (aperçu) -->
+  <section class="py-5 bg-dark">
+    <div class="container">
+      <h2 class="text-center mb-5">Projets récents</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card">
+            <!-- REMPLACEZ PAR VOTRE IMAGE DE PROJET -->
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=300&fit=crop" class="card-img-top" alt="Projet 1">
+            <div class="card-body">
+              <h5>Gestion ONG</h5>
+              <p class="card-text">Application de suivi des membres et des dons.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop" class="card-img-top" alt="Projet 2">
+            <div class="card-body">
+              <h5>Site e-commerce</h5>
+              <p class="card-text">Boutique en ligne pour un supermarché local.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=500&h=300&fit=crop" class="card-img-top" alt="Projet 3">
+            <div class="card-body">
+              <h5>Campagne CM</h5>
+              <p class="card-text">Stratégie Facebook ayant multiplié l’engagement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="portfolio.html" class="btn btn-outline-light">Tout mon portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Témoignages -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Témoignages</h2>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <blockquote class="p-4 bg-dark rounded">
+            <p>“Antipas a créé une application de gestion parfaite pour notre ONG. Un travail propre et dans les délais.”</p>
+            <footer class="blockquote-footer mt-2 text-white">Directeur ONG Solidarité Plus</footer>
+          </blockquote>
+        </div>
+        <div class="col-md-6 mb-4">
+          <blockquote class="p-4 bg-dark rounded">
+            <p>“Grâce à son community management, notre page a gagné en visibilité et en interactions.”</p>
+            <footer class="blockquote-footer mt-2 text-white">Propriétaire supermarché</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page avec liens sociaux -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-2">Suivez-moi</p>
+      <!-- REMPLACEZ les href par vos vrais liens -->
+      <a href="https://www.facebook.com/alpha.ilischboscheth" class="text-decoration-none mx-2"><i class="bi bi-facebook fs-4 text-light"></i></a>
+      <a href="https://wa.me/243975818357?text=Bonjour%20Antipas,%20je%20souhaite%20un%20devis" class="text-decoration-none mx-2" target="_blank">
+        <i class="bi bi-whatsapp fs-4 text-light"></i>
+        </a>
+      <p class="mt-3 text-muted">© 2026 Antipas - Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (inclut Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Petit script pour le scroll fluide si on avait des ancres (optionnel) -->
+  <script>
+    // Active le lien actif dans la navbar selon la page (déjà géré par classe active sur chaque page)
+  </script>
+</body>
+</html>
